@@ -555,6 +555,128 @@ a {
   color: #9ca3af;
 }
 
+.counselee-cols {
+  grid-template-columns: 1fr 1.15fr;
+}
+
+.counselee-card .counselee-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.counselee-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.counselee-name .case {
+  margin-left: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.counselee-meta {
+  margin-top: 2px;
+  font-size: 10.5px;
+  color: #6b7280;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 3px 8px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.stat-row span {
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: #374151;
+  font-size: 10.5px;
+  padding: 3px 8px;
+}
+
+.stat-row b {
+  color: #0f766e;
+  margin-right: 2px;
+}
+
+.card h4.sub {
+  margin: 0 0 6px;
+  font-size: 11px;
+  color: #4b5563;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px 8px;
+}
+
+.info-grid label {
+  display: block;
+  color: #9ca3af;
+  font-size: 9.5px;
+  margin-bottom: 1px;
+}
+
+.info-grid > div > div {
+  color: #111827;
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+.info-grid .muted {
+  color: #d1d5db;
+}
+
+.sort-pills {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.sort-pills i {
+  font-style: normal;
+  font-size: 10px;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  color: #6b7280;
+  padding: 2px 7px;
+}
+
+.sort-pills i.on {
+  background: #ccfbf1;
+  border-color: #99f6e4;
+  color: #0f766e;
+}
+
+.next-appt {
+  margin: -2px 0 8px;
+  font-size: 10.5px;
+  color: #0369a1;
+  background: #e0f2fe;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
 .session-list {
   display: flex;
   flex-direction: column;
@@ -1223,8 +1345,13 @@ kbd,
     display: none;
   }
 
-  .cols {
+  .cols,
+  .counselee-cols {
     grid-template-columns: 1fr;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr 1fr;
   }
 
   .toc {
