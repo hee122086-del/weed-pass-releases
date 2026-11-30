@@ -521,6 +521,17 @@ a {
   background: #f8fbfb;
 }
 
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.field-row .field {
+  margin-bottom: 0;
+}
+
 .field {
   margin-bottom: 8px;
 }
@@ -544,37 +555,55 @@ a {
   color: #9ca3af;
 }
 
-.timeline {
-  border-left: 2px solid #ccfbf1;
-  margin-left: 6px;
-  padding-left: 12px;
+.session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
-.timeline div {
-  position: relative;
-  margin-bottom: 10px;
+.session-row {
+  display: grid;
+  grid-template-columns: 4.5rem 7.2rem 1fr;
+  gap: 8px;
+  align-items: center;
+  padding: 7px 8px;
+  border: 1px solid #e8eeec;
+  border-radius: 8px;
+  background: #fff;
 }
 
-.timeline div::before {
-  content: '';
-  position: absolute;
-  left: -18px;
-  top: 4px;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--brand-600);
-  border: 2px solid #fff;
+.session-row .badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 3px 0;
 }
 
-.timeline b {
-  display: block;
-  font-size: 11px;
+.session-row .badge.b-ind {
+  background: #ecfdf5;
+  color: #047857;
 }
 
-.timeline span {
+.session-row .badge.b-par {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.session-row .when {
   color: #6b7280;
   font-size: 10.5px;
+  white-space: nowrap;
+}
+
+.session-row .topic {
+  color: #111827;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 /* 확인증 그림 */
