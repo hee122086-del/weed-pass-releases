@@ -174,26 +174,33 @@ a {
   font-size: 17px;
 }
 
-.hero-points {
+.hero-side .hero-lead {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.hero-help {
+  list-style: none;
   margin: 0 0 22px;
   padding: 0;
-  list-style: none;
   display: grid;
-  gap: 8px;
-  font-size: 15px;
-  line-height: 1.45;
+  gap: 4px;
+}
+
+.hero-help li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 14px;
+  line-height: 1.5;
   color: var(--muted);
 }
 
-.hero-points li {
-  position: relative;
-  padding-left: 1em;
-}
-
-.hero-points li::before {
+.hero-help li::before {
   content: "·";
   position: absolute;
-  left: 0;
+  left: 2px;
   color: var(--brand);
   font-weight: 700;
 }
