@@ -31,12 +31,15 @@
     .catch(function () {})
 
   function showDeveloper(info) {
-    var name = (info.name || '').trim()
-    var affiliation = (info.affiliation || '').trim()
-    var email = (info.email || '').trim()
+    if (!info || typeof info !== 'object') return
+    var name = String(info.name || '').trim()
+    var affiliation = String(info.affiliation || '').trim()
+    var email = String(info.email || '').trim()
+    if (!name && !affiliation && !email) return
     var who = [name, affiliation && '(' + affiliation + ')'].filter(Boolean).join(' ')
     document.querySelectorAll('.js-developer').forEach(function (el) {
       el.textContent = who ? '개발 ' + who + ' · 문의 ' : '개발·문의 '
+      if (!email) return
       var mail = document.createElement('a')
       mail.href = 'mailto:' + email
       mail.textContent = email
@@ -44,7 +47,7 @@
     })
   }
 
-  fetch('developer.json', { cache: 'no-cache' })
+  fetch(new URL('developer.json', window.location.href).href, { cache: 'no-store' })
     .then(function (response) {
       return response.ok ? response.json() : Promise.reject(response.status)
     })
