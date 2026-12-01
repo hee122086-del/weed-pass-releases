@@ -214,15 +214,45 @@ a {
   border-radius: 14px;
 }
 
-.feature-shot {
-  padding: 0;
-  background: #f3f7f6;
+.counselee-preview .main {
+  padding: 12px;
 }
 
-.feature-shot img {
-  display: block;
-  width: 100%;
-  height: auto;
+.counselee-preview .card {
+  min-width: 0;
+}
+
+.counselee-preview .info-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+}
+
+.counselee-preview .info-grid > div > div {
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.counselee-preview .next-appt {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #0369a1;
+  background: #e0f2fe;
+  border-radius: 6px;
+  padding: 5px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.counselee-preview .session-row {
+  grid-template-columns: 3.6rem 6.6rem minmax(0, 1fr);
+  gap: 6px;
+  padding: 6px 8px;
 }
 
 .titlebar {
@@ -567,7 +597,8 @@ a {
 }
 
 .counselee-cols {
-  grid-template-columns: 1fr 1.15fr;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+  gap: 10px;
 }
 
 .counselee-card .counselee-head {
@@ -637,8 +668,8 @@ a {
 
 .info-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 6px 8px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 10px;
 }
 
 .info-grid label {
@@ -680,12 +711,14 @@ a {
 }
 
 .next-appt {
-  margin: -2px 0 8px;
-  font-size: 10.5px;
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
   color: #0369a1;
   background: #e0f2fe;
   border-radius: 6px;
-  padding: 4px 8px;
+  padding: 5px 8px;
 }
 
 .session-list {
