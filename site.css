@@ -196,6 +196,20 @@ a {
   font-size: 13px;
   color: var(--muted);
   text-align: center;
+  line-height: 1.45;
+}
+
+.feature-visual {
+  min-width: 0;
+}
+
+.feature .shot-note,
+.feature-visual .shot-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.45;
 }
 
 /* 앱 화면 그림 */
