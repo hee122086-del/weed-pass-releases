@@ -828,23 +828,52 @@ a {
 }
 
 .slip h5 {
-  margin: 0 0 10px;
+  margin: 0 0 8px;
   text-align: center;
-  font-size: 14px;
-  letter-spacing: 0.3em;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.slip-meta {
+  text-align: right;
+  margin-bottom: 8px;
+  color: #374151;
+  line-height: 1.45;
 }
 
 .slip .box {
   border: 1.5px solid #111827;
   padding: 10px;
   text-align: center;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
+  line-height: 1.55;
+}
+
+.slip-note {
+  margin: 0 0 10px;
+  text-align: center;
+  color: #4b5563;
+  line-height: 1.45;
 }
 
 .slip .sign {
   display: flex;
   justify-content: space-between;
   color: #6b7280;
+}
+
+.slip .sign.slip-sign-col {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  color: #374151;
+}
+
+.slip-footer {
+  margin: 10px 0 0;
+  text-align: right;
+  color: #374151;
+  line-height: 1.45;
 }
 
 .tt {
